@@ -1,6 +1,6 @@
 The Catalog holds all the words which will be used in random generators. It is organized as an XML file, like this:
 
-/<Catalog/>  
+<Catalog>  
     /<Entry/>  
         /<name/>shortsword/<//name/>  
         /<tag/>noun/<//tag/>  
