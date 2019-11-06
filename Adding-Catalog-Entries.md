@@ -2,13 +2,13 @@ The Catalog holds all the words which will be used in random generators. It is o
 
 ```
 <Catalog>  
-    /<Entry/>  
-        /<name/>shortsword/<//name/>  
-        /<tag/>noun/<//tag/>  
-        /<tag/>weapon/<//tag/>  
-        /<tag/>canBeMetal/<//tag/>  
-    /<//Entry/>  
-/<//Catalog/>
+    <Entry>  
+        <name>shortsword</name>  
+        <tag>noun</tag>  
+        <tag>weapon</tag>  
+        <tag>canBeMetal</tag>  
+    </Entry>  
+</Catalog>
 ```
 
 Each Entry is a word for the generators. Words will be selected based on their tags.
